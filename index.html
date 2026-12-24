@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>株式会社IPPO 大隅様　経営者との出会いと提案力を増やすご支援｜株式会社コミクス</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet">
+<style>
+      :root {
+        --ink: #221714;
+        --sub: #54504e;
+        --blue: #0068b6;
+        --deep: #0a3d66;
+        --pale: #eaf3fa;
+        --line: #ccd8e2;
+        --red: #fb4113;
+        --redtx: #c42c05;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background: #fff;
+        color: var(--ink);
+        font:
+          400 17px/1.85 "Noto Sans JP",
+          "Yu Gothic",
+          sans-serif;
+        font-feature-settings: "palt";
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: "Zen Kaku Gothic New", "Noto Sans JP", sans-serif;
+        font-weight: 900;
+        line-height: 1.4;
+        margin: 0;
+        text-wrap: balance;
+        word-break: auto-phrase;
+      }
+      p {
+        margin: 0;
+      }
+      a {
+        color: var(--blue);
+      }
+      a:focus-visible,
+      input:focus-visible {
+        outline: 3px solid var(--red);
+        outline-offset: 3px;
+      }
+      .w {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 0 28px;
+      }
+      header {
+        background: var(--deep);
+        color: #fff;
+        padding: 48px 0 56px;
+      }
+      .to {
+        font-weight: 700;
+        font-size: 18px;
+      }
+      .to span {
+        font-weight: 400;
+        opacity: 0.85;
+        margin-left: 0.6em;
+      }
+      h1 {
+        font-size: clamp(32px, 4.7vw, 56px);
+        margin-top: 26px;
+      }
+      h1 span {
+        display: inline-block;
+      }
+      .lead {
+        margin-top: 20px;
+        font-size: 18px;
+        max-width: 42em;
+      }
+      .eq {
+        list-style: none;
+        margin: 40px 0 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 34px;
+      }
+      .eq li {
+        position: relative;
+        background: #fff;
+        color: var(--deep);
+        padding: 18px 18px 20px;
+      }
+      .eq li + li::before {
+        content: "＋";
+        position: absolute;
+        left: -34px;
+        width: 34px;
+        text-align: center;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #fff;
+        font-size: 28px;
+        font-weight: 700;
+        line-height: 1;
+      }
+      .eq b {
+        display: block;
+        font:
+          900 21px/1.4 "Zen Kaku Gothic New",
+          sans-serif;
+        margin-top: 10px;
+      }
+      .eq span:not(.no) {
+        display: block;
+        font-size: 15px;
+        line-height: 1.65;
+        color: var(--sub);
+        margin-top: 4px;
+      }
+      .no {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background: var(--blue);
+        color: #fff;
+        display: inline-grid;
+        place-items: center;
+        font:
+          900 17px/1 "Zen Kaku Gothic New",
+          sans-serif;
+        flex: none;
+      }
+      section {
+        padding: 70px 0;
+      }
+      .tint {
+        background: var(--pale);
+      }
+      h2 {
+        font-size: clamp(25px, 3vw, 35px);
+      }
+      .intro {
+        margin-top: 14px;
+        max-width: 45em;
+      }
+      h3 {
+        font-size: 21px;
+      }
+      .note {
+        font-size: 15px;
+        line-height: 1.75;
+        color: var(--sub);
+        margin-top: 16px;
+      }
+      .calc {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 48px;
+        align-items: center;
+        margin-top: 30px;
+      }
+      .calc label {
+        display: grid;
+        grid-template-columns: 32px 11em 1fr 4em;
+        gap: 14px;
+        align-items: center;
+        padding: 13px 0;
+        border-bottom: 1px solid var(--line);
+        font-weight: 700;
+      }
+      .calc input {
+        width: 100%;
+        accent-color: var(--blue);
+        height: 28px;
+        margin: 0;
+      }
+      .calc output {
+        font-variant-numeric: tabular-nums;
+        text-align: right;
+      }
+      .res {
+        background: var(--deep);
+        color: #fff;
+        padding: 28px;
+        text-align: center;
+      }
+      .res b {
+        display: block;
+        font:
+          900 clamp(54px, 7vw, 82px)/1.15 "Zen Kaku Gothic New",
+          sans-serif;
+        font-variant-numeric: tabular-nums;
+      }
+      .res b small {
+        font-size: 0.4em;
+        margin-left: 0.1em;
+      }
+      .nums {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        border-top: 2px solid var(--ink);
+        margin-top: 30px;
+      }
+      .nums div {
+        padding: 18px 18px 4px 0;
+      }
+      .nums div + div {
+        padding-left: 18px;
+        border-left: 1px solid var(--line);
+      }
+      .nums b {
+        display: block;
+        font:
+          900 clamp(28px, 3.4vw, 40px)/1.25 "Zen Kaku Gothic New",
+          sans-serif;
+        color: var(--blue);
+        white-space: nowrap;
+      }
+      .nums b small {
+        font-size: 0.5em;
+        margin-left: 0.15em;
+      }
+      .nums span {
+        font-size: 16px;
+        line-height: 1.65;
+        display: block;
+      }
+      .scroll {
+        overflow-x: auto;
+        margin-top: 28px;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 16px;
+        line-height: 1.7;
+      }
+      th,
+      td {
+        text-align: left;
+        vertical-align: top;
+        padding: 16px 14px;
+        border-bottom: 1px solid var(--line);
+      }
+      thead th {
+        background: var(--deep);
+        color: #fff;
+        font-weight: 700;
+      }
+      tbody th {
+        font-weight: 700;
+      }
+      .issue tbody th {
+        width: 10.5em;
+      }
+      .issue tbody th .no {
+        margin-bottom: 8px;
+      }
+      .issue td {
+        width: 28%;
+      }
+      .issue td:nth-child(3) {
+        background: #fff3ee;
+      }
+      .tag {
+        display: inline-block;
+        font-size: 14px;
+        line-height: 1.5;
+        font-weight: 700;
+        color: var(--redtx);
+        border: 1px solid var(--redtx);
+        padding: 0 7px;
+        margin-left: 8px;
+        background: #fff;
+        vertical-align: 1px;
+      }
+      .bars {
+        margin: 30px 0 0;
+        padding: 0;
+        list-style: none;
+      }
+      .bars li {
+        display: grid;
+        grid-template-columns: 13.5em 1fr 5em 20em;
+        gap: 16px;
+        align-items: center;
+        padding: 11px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .bars i {
+        display: block;
+        height: 20px;
+        background: var(--blue);
+      }
+      .bars b {
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+      }
+      .bars em {
+        font-style: normal;
+        font-size: 16px;
+        line-height: 1.6;
+      }
+      .first {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+        margin-top: 22px;
+      }
+      .first div {
+        border-top: 4px solid var(--blue);
+        padding-top: 14px;
+      }
+      .first p {
+        font-size: 16px;
+        margin-top: 6px;
+      }
+      .do {
+        border-top: 2px solid var(--ink);
+        padding: 26px 0 30px;
+        display: grid;
+        grid-template-columns: 15em 1fr;
+        gap: 36px;
+      }
+      .dos {
+        margin-top: 32px;
+      }
+      .do .hd {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+      }
+      .do ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px 34px;
+      }
+      #fde .pl { margin-top: 6px; }
+      .do li b {
+        display: block;
+        font-size: 18px;
+        line-height: 1.6;
+      }
+      .do li {
+        font-size: 16px;
+        line-height: 1.8;
+      }
+      .fact {
+        grid-column: 2;
+        background: #fff;
+        border-left: 6px solid var(--blue);
+        padding: 12px 18px;
+        font-size: 16px;
+        margin-top: -14px;
+      }
+      .price {
+        white-space: nowrap;
+        font-weight: 700;
+        color: var(--blue);
+      }
+      .plan tbody th {
+        white-space: nowrap;
+      }
+      .plan .grp th {
+        background: var(--pale);
+        color: var(--deep);
+        white-space: normal;
+      }
+      .plan .pick {
+        background: #fff3ee;
+      }
+      .plan .pick th small {
+        display: block;
+        color: var(--redtx);
+        font-size: 15px;
+      }
+      .nw {
+        white-space: nowrap;
+      }
+      .rec {
+        border-left: 6px solid var(--red);
+        padding: 4px 0 4px 22px;
+        margin-top: 34px;
+        max-width: 47em;
+      }
+      .rec p {
+        margin-top: 8px;
+      }
+      .pay {
+        margin-top: 18px;
+        max-width: 760px;
+      }
+      .pay td,
+      .pay thead th + th {
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+      }
+      .sub {
+        margin-top: 48px;
+      }
+      .steps {
+        list-style: none;
+        padding: 0;
+        margin: 30px 0 0;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 22px;
+      }
+      .steps li {
+        border-top: 4px solid var(--blue);
+        padding-top: 14px;
+      }
+      .steps span {
+        color: var(--blue);
+        font-weight: 700;
+      }
+      .steps p {
+        font-size: 16px;
+        margin-top: 6px;
+      }
+      .ask {
+        margin: 26px 0 0;
+        padding: 0 0 0 1.4em;
+        max-width: 50em;
+      }
+      .ask li {
+        padding: 8px 0 8px 6px;
+      }
+      .ask li::marker {
+        font-weight: 700;
+        color: var(--blue);
+      }
+      footer {
+        background: var(--deep);
+        color: #fff;
+        padding: 50px 0;
+      }
+      footer a {
+        color: #fff;
+      }
+      .btn {
+        display: inline-block;
+        background: #fff;
+        color: var(--deep);
+        font-weight: 700;
+        padding: 13px 24px;
+        text-decoration: none;
+        margin: 20px 0 26px;
+      }
+      .src {
+        font-size: 15px;
+        line-height: 1.8;
+        color: var(--sub);
+        padding-top: 42px;
+        padding-bottom: 42px;
+      }
+      .src ul {
+        margin: 10px 0 0;
+        padding-left: 1.3em;
+      }
+      .src a {
+        overflow-wrap: anywhere;
+      }
+      @media screen and (max-width: 860px) {
+        .w {
+          padding-left: 20px;
+          padding-right: 20px;
+        }
+        section {
+          padding: 52px 0;
+        }
+        .eq {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+        .eq li {
+          display: grid;
+          grid-template-columns: 32px 1fr;
+          gap: 0 14px;
+          padding: 14px 16px;
+        }
+        .eq li + li::before {
+          left: 0;
+          width: 100%;
+          top: -15px;
+        }
+        .eq b {
+          margin-top: 0;
+        }
+        .eq span:last-child {
+          grid-column: 2;
+        }
+        .calc {
+          grid-template-columns: 1fr;
+          gap: 26px;
+        }
+        .calc label {
+          grid-template-columns: 32px 1fr 4em;
+          gap: 6px 12px;
+        }
+        .calc input {
+          grid-column: 1/-1;
+          grid-row: 2;
+        }
+        .nums {
+          grid-template-columns: 1fr 1fr;
+        }
+        .nums div {
+          padding: 16px 12px 8px 0;
+        }
+        .nums div + div {
+          padding-left: 0;
+          border-left: 0;
+        }
+        .nums div:nth-child(even) {
+          padding-left: 14px;
+          border-left: 1px solid var(--line);
+        }
+        .bars li {
+          grid-template-columns: 1fr auto;
+          gap: 4px 12px;
+        }
+        .bars i {
+          grid-column: 1/-1;
+          grid-row: 2;
+          height: 14px;
+        }
+        .bars em {
+          grid-column: 1/-1;
+        }
+        .first,
+        .steps,
+        .do,
+        .do ul {
+          grid-template-columns: 1fr;
+        }
+        .do {
+          gap: 18px;
+        }
+        .fact {
+          grid-column: 1;
+          margin-top: 0;
+        }
+        .cards,
+        .cards tbody,
+        .cards tr,
+        .cards tbody th,
+        .cards td {
+          display: block;
+          width: auto;
+        }
+        .cards thead {
+          display: none;
+        }
+        .cards tr {
+          border: 1px solid var(--line);
+          padding: 16px;
+          margin-bottom: 14px;
+        }
+        .cards tbody th,
+        .cards td {
+          border: 0;
+          padding: 0;
+        }
+        .cards tbody th {
+          font-size: 19px;
+        }
+        .cards td {
+          margin-top: 8px;
+        }
+        .cards td[data-l]::before {
+          content: attr(data-l);
+          display: block;
+          font-weight: 700;
+          color: var(--deep);
+          font-size: 15px;
+        }
+        .issue td:nth-child(3) {
+          padding: 10px 12px;
+        }
+        .plan .grp {
+          padding: 10px 16px;
+          background: var(--pale);
+        }
+        .pay th,
+        .pay td {
+          padding: 12px 8px;
+          font-size: 15px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+      @media print {
+        @page { 
+          size: A4 landscape;
+          margin: 9mm;
+        }
+        * {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+        body {
+          font-size: 14px;
+        }
+        section {
+          padding: 26px 0;
+        }
+        .do,
+        .eq,
+        .calc,
+        .nums,
+        .first,
+        .steps,
+        .rec,
+        tr,
+        .bars li,
+        .ask li,
+        .pay {
+          break-inside: avoid;
+        }
+        h2,
+        h3 {
+          break-after: avoid;
+        }
+        .scroll {
+          overflow: visible;
+        }
+      }
+      .pl { display: block; color: var(--blue); font-weight: 700; font-size: 15px; margin-top: 2px; }
+      .ib { display: inline-block; }
+      .nm { white-space: nowrap; }
+      .mini { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--blue); color: #fff; font-size: 14px; line-height: 1; margin-right: 6px; }
+      @media screen and (max-width: 860px) { .to span { display: block; margin-left: 0; } }
+      @media print { body { zoom: 0.86; } header { padding: 34px 0 40px; } .src { padding-top: 24px; } .src strong, .intro { break-after: avoid; } .intro, .note { break-inside: avoid; } .src { padding-bottom: 0; } footer { padding: 26px 0; } .ask li { padding: 4px 0 4px 6px; } .src ul { margin-top: 4px; } }
+    
+.eq b{margin-top:0}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:30px}
+.tri>div{border-top:4px solid var(--blue);padding-top:14px}
+.tri .hum{border-top-color:var(--red)}
+.tri small{font-size:16px;color:var(--sub);margin-left:.6em}
+.tri ul{list-style:none;margin:10px 0 0;padding:0}
+.tri li{padding:9px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.6}
+.tri li.top{font-weight:700}
+.tri li.top::after,.mark{content:"最初に";display:inline-block;font-size:13px;line-height:1.5;font-weight:700;color:var(--redtx);border:1px solid var(--redtx);padding:0 6px;margin-left:8px;vertical-align:1px}
+.mark{margin:0 4px 0 0}
+.do .hd h3{line-height:1.55}
+@media screen and (max-width:860px){.tri{grid-template-columns:1fr}.eq li{display:block}}
+@media screen and (max-width:480px){.pay th,.pay td{padding:12px 5px!important;font-size:14px!important}.pay tbody th .nw{white-space:normal}}
+@media print{.tri{break-inside:avoid}}
+</style></head><body>
+<header><div class="w">
+<p class="to">株式会社IPPO　取締役　大隅 識文 様<span>2026年12月25日　株式会社コミクス</span></p>
+<h1><span>次の一歩を踏み出す会社と、</span><span>もっと出会う。</span></h1>
+<p class="lead">居抜きの移転は、入居する会社、退去する会社、ビルのオーナーの三者の条件がそろって成り立ちます。当社は、経営者との面談を増やす営業支援で三者との接点を増やし、生成AIの活用支援で提案の準備を短くします。貴社が大事にされている「人の介在価値」に、もっと時間を使えるように。</p>
+<ol class="eq" aria-label="居抜きの移転に必要な三者">
+<li><b>入居したい会社</b><span>増員に合わせ、次のオフィスを探したい</span></li>
+<li><b>退去する会社</b><span>内装を残し、原状回復の費用を抑えたい</span></li>
+<li><b>ビルのオーナー</b><span>空室の期間を短くし、よい入居者を迎えたい</span></li>
+</ol>
+</div></header>
+<main>
+<section><div class="w">
+<h2><span class="ib">一人の経営者との出会いが、</span><span class="ib">三者のどの入口にもなる</span></h2>
+<p class="intro">増員を考える経営者は、入居のお客様であると同時に、いまのオフィスから退去するお客様でもあります。ビルを持つ会社の経営者なら、オーナーとしてのお付き合いも始まります。経営者と会う数を増やすことは、貴社の三者すべてを増やすことにつながると、当社は考えています。</p>
+<div class="nums">
+<div><b>90<small>%以上</small></b><span>居抜きオフィスのご紹介実績</span></div>
+<div><b>1,000<small>件以上</small></b><span>「ハイッテ」に載る、都心6区の居抜きオフィス・事務所情報</span></div>
+<div><b>200<small>棟近く</small></b><span>毎月集まる居抜き物件（関口社長のインタビューより）</span></div>
+<div><b>45<small>の提携先</small></b><span>VC紹介パッケージで掲載されている投資会社など（当社で数えました）</span></div>
+</div>
+<p class="note">いずれも貴社サイトの記載です。物件の情報と、スタートアップとのつながりは、すでに大きな強みです。ここに「まだ出会っていない経営者」が加わると、強みがさらに生きます。</p>
+</div></section>
+
+<section class="tint"><div class="w">
+<h2>伸びしろは、3つあると考えました</h2>
+<p class="intro">貴社サイトで確認できたことをもとにした、当社の仮説です。違うところは、当日ぜひ直してください。</p>
+<div class="scroll"><table class="issue cards" style="background:#fff">
+<thead><tr><th>伸びしろ</th><th>確認できたこと</th><th>課題の仮説<span class="tag">推定</span></th><th>打つ手</th></tr></thead>
+<tbody>
+<tr><th><span class="no">1</span><br>出会う経営者の幅</th>
+<td data-l="確認できたこと">お客様の90%以上がスタートアップ・ベンチャー企業。VCとの提携や交流会、スタートアップ向けの展示会への出展で、接点を築いている。</td>
+<td data-l="課題の仮説（推定）">スタートアップの外にも、人を増やしている中堅・中小企業は多い。その経営者と直接会う場は、まだ増やせるのではないか。</td>
+<td data-l="打つ手">業種を越えた経営者会食と、決裁者への個別のご紹介。</td></tr>
+<tr><th><span class="no">2</span><br>出会う時期の早さ</th>
+<td data-l="確認できたこと">解約通知は、解約日の3〜6か月前に必要とされる。居抜きでは、入居、退去、オーナーの三者の条件がそろう必要がある。</td>
+<td data-l="課題の仮説（推定）">お問い合わせが来たときには、時期が決まっていることもある。採用や増員の話をしている段階で知り合えれば、三者を合わせる時間を長く取れる。</td>
+<td data-l="打つ手">「採用」「売上拡大」など、移転の手前にある悩みをテーマにした会食へ。</td></tr>
+<tr><th><span class="no">3</span><br>提案の準備にかかる時間</th>
+<td data-l="確認できたこと">経営計画や採用計画まで聞き、費用を試算して提案している。社員は46名。業界未経験の方も迎えている。</td>
+<td data-l="課題の仮説（推定）">ていねいな提案ほど、調査、試算、記録に時間がかかる。経験の浅い方が同じ質で提案できるまでにも、時間がかかるのではないか。</td>
+<td data-l="打つ手">調査、試算表、記録の下書きをAIに任せ、人は見立てと交渉に集中する。</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section><div class="w">
+<h2><span class="ib">移転のきっかけになる悩みを、</span><span class="ib">経営者はすでに抱えている</span></h2>
+<p class="intro">当社の決裁者データベースから、オフィス移転のきっかけになりうる悩みを抜き出しました。貴社がお話しできそうなことも添えました。</p>
+<ul class="bars">
+<li><span>採用を強化したい</span><i style="width:100%"></i><b>1,295人</b><em>増員で手狭になる前の移転計画</em></li>
+<li><span>固定費を削減したい</span><i style="width:64.2%"></i><b>832人</b><em>面積の見直しと、原状回復費を抑える居抜き退去</em></li>
+<li><span>健康と働きやすさを高めたい</span><i style="width:58%"></i><b>751人</b><em>働き方に合わせたレイアウトと立地</em></li>
+<li><span>資本政策を加速させたい</span><i style="width:55.1%"></i><b>714人</b><em>資金調達の時期に合わせた移転計画</em></li>
+<li><span>組織の運営を強化したい</span><i style="width:49%"></i><b>635人</b><em>拠点の統合や、部署が集まりやすい場所づくり</em></li>
+<li><span>離職率を改善したい</span><i style="width:44.2%"></i><b>573人</b><em>社員が来たくなるオフィスづくり</em></li>
+</ul>
+<p class="note">出典: コミクス保有 決裁者DX課題データベース（2026年11月16日）。同じ方が複数の悩みに含まれる場合があるため、合計はしていません。人数は悩みをお持ちの方の数で、オフィスの移転を検討中の方の数ではありません。移転との対応は当社の見立てです。</p>
+<h3 class="sub">最初に会いにいく相手（案）</h3>
+<div class="first">
+<div><h3>採用を増やしている会社の経営者</h3><p>増員の計画は、次のオフィスの話に直結します。当社の経営者会食では、採用・人材育成をテーマにした回を2027年1〜5月に12回予定しています。直近は1月14日と21日です。</p></div>
+<div><h3>営業の体制を広げる会社の経営者</h3><p>人が増え、拠点も増える時期です。東京と福岡の両方で支援できる貴社の強みを伝えられます。営業組織・売上をテーマにした会食は、1月26日と2月15日です。</p></div>
+<div><h3>経営者のお客様を多く持つ会社</h3><p>士業、内装、採用支援など、移転の相談を先に聞く立場の方です。続けてご紹介し合える関係を目指せます。協業で売上拡大をテーマにした会食は、2月9日です。</p></div>
+</div>
+</div></section>
+
+<section class="tint"><div class="w">
+<h2>コミクスがお手伝いできること</h2>
+<p class="intro">当社は、営業支援で148社、生成AIの活用支援で321社をご支援してきました（2026年11月末現在）。出会いを増やすことと、出会ったあとの提案を強くすることを、同じ会社がまとめて支えます。青い文字は、その支援を行うプランです。</p>
+<div class="dos">
+<div class="do"><div class="hd"><span class="no">1</span><h3>営業支援<br>経営者との面談を増やす</h3></div>
+<ul>
+<li><b>経営者会食</b>月10回、渋谷を中心に開催。貴社の東京本社と同じ街です。1回10〜15名、取締役クラスの方だけの少人数で、鈴木が参加者を一人ずつ紹介します。<span class="pl">営業支援の全プラン</span></li>
+<li><b>会食のあとの個別面談へ</b>会食は売り込む場ではなく、人として知り合う場です。そこで生まれた信頼を、後日の面談につなげます。会食後の商談フォローも行います。<span class="pl">bondプレミアム</span></li>
+<li><b>決裁者への個別のご紹介</b>会いたい相手の条件を一緒に決め、当社の経営者のつながり（35,000人以上・2026年11月現在）からお声がけします。<span class="pl">営業顧問、bondプレミアム</span></li>
+<li><b>いつでも経営相談</b>7社の創業と4社の事業売却を経験した鈴木に、専用グループで相談できます。採用、組織づくり、新規事業も対象です。<span class="pl">鈴木顧問light</span></li>
+</ul></div>
+<div class="do"><div class="hd"><span class="no">2</span><h3>生成AI活用支援<br>提案の準備を短くする</h3></div>
+<ul>
+<li><b>商談の準備を早くする</b>相手の事業、資金調達、採用計画を調べ、聞くべき質問までAIがまとめます。経営者の前で、深い問いから始められます。<span class="pl">社内FDE育成プログラム、支援パック</span></li>
+<li><b>提案書と費用試算の下書き</b>物件の比較表、移転費用の試算、提案書の初稿までを用意します。数字の確認と見立ては、営業の方が行います。<span class="pl">社内FDE育成プログラム、支援パック</span></li>
+<li><b>お使いのツールの上に載せる</b>SalesforceやSlackを入れ替えず、記録の入力案や、連絡する時期のお知らせを足していきます。<span class="pl">社内FDE育成プログラム、支援パック</span></li>
+<li><b>お客様の情報を守る</b>退去の予定、決算書、個人情報など、AIに入れない情報の線引きを最初に決めます。社外に出すものは、必ず人が確かめます。<span class="pl">生成AI活用支援の全プラン</span></li>
+</ul>
+<p class="fact">当社の実測: 1か月で提案・診断資料165本（67社分）を作成。送付37、商談26、受注20（2026年7月18日〜8月18日）</p></div>
+</div>
+</div></section>
+
+<section><div class="w">
+<h2><span class="ib">AIに任せる仕事と、</span><span class="ib">人が担い続ける仕事</span></h2>
+<p class="intro">貴社の業務を18件に整理し、3つに分けました。公開情報と業界の一般的な流れからの推定です。詳しい一覧は、面談でご覧いただけます。</p>
+<div class="tri">
+<div><h3>AIに任せやすい<small>6件</small></h3><ul><li class="top">商談準備の企業調査</li><li class="top">商談記録の入力</li><li>物件原稿の作成</li><li>移転工程と期限の管理</li><li>移転後の質問対応</li><li>請求と入金の照合</li></ul></div>
+<div><h3>AIと人で一緒に<small>8件</small></h3><ul><li class="top">移転提案書とコスト試算</li><li class="top">移転時期の再連絡</li><li class="top">入居審査の資料準備</li><li>後継テナントの照合</li><li>移転記事・事例の下書き</li><li>新人の提案練習</li><li>契約書類の点検</li><li>内装イメージの作成</li></ul></div>
+<div class="hum"><h3>人が担い続ける<small>4件</small></h3><ul><li>オーナーとの条件交渉</li><li>重要事項の説明</li><li>退去情報の扱いの判断</li><li>採用の最終面接</li></ul></div>
+</div>
+<p class="note"><span class="mark">最初に</span>の印は、効果が大きく、始めやすいと当社が考えた5件です。</p>
+<h3 class="sub">準備の時間が減ると、お客様に使える時間はどれだけ増えるか</h3>
+<div class="calc"><div>
+<label><span class="no">1</span>営業の人数<input id="n" type="range" min="1" max="40" step="1" value="10"><output id="no">10人</output></label>
+<label><span class="no">2</span>1人が1日に減らせる時間<input id="m" type="range" min="5" max="60" step="5" value="30"><output id="mo">30分</output></label>
+</div><div class="res" aria-live="polite">1年で生まれる時間<b><span id="h">1,200</span><small>時間</small></b></div></div>
+<p class="note">人数 × 短くなる時間 × 年240営業日の計算です。人数と時間は仮の値で、貴社の数字ではありません。効果を保証するものではありません。</p>
+</div></section>
+
+<section class="tint"><div class="w">
+<h2>プランと費用</h2>
+<p class="intro">営業支援と生成AI活用支援は、どちらか一方からでも始められます。費用はすべて税別です。</p>
+<div class="scroll"><table class="plan cards" style="background:#fff">
+<thead><tr><th>プラン</th><th>費用</th><th>主な内容</th></tr></thead>
+<tbody>
+<tr class="grp"><th colspan="3">営業支援（経営者との面談を増やす）</th></tr>
+<tr><th>AI経営者クラブβ</th><td class="price">月5万円</td><td>経営者会食 月1回、朝の会 3か月に1回、Facebookでのご紹介、AI専門家との60分相談 月1回</td></tr>
+<tr class="pick"><th>鈴木顧問light<small>当社のおすすめ</small></th><td class="price">月15万円<br>（年間一括 120万円）</td><td>経営者会食 月2回まで優先参加、専用グループでいつでも経営相談（回数の制限なし）</td></tr>
+<tr><th>営業顧問</th><td class="price">月30万円</td><td>経営者会食 月3回まで、鈴木との経営相談 月2回、Facebook投稿 毎月1回、決裁者のご紹介</td></tr>
+<tr><th>bondプレミアム</th><td class="price">年600万円</td><td>条件に合う決裁者へのご紹介（商談件数の目標を設定）、個別DM（不定期）、経営者会食 月3回までと会食後の商談フォロー、経営戦略ミーティング（最初の3か月は隔週）、代表者どうしのFacebookでの相互紹介（友達2,000名以上が目安）</td></tr>
+<tr class="grp"><th colspan="3">生成AI活用支援（提案の準備を短くする）</th></tr>
+<tr><th>生成AI活用支援パック<br>ベーシック</th><td class="price">月20万円<br>（6か月 120万円）</td><td>業務の棚卸し、活用のレクチャー、自動化のご支援。4名さままで、当社の稼働は月10時間まで</td></tr>
+<tr><th>生成AI活用顧問</th><td class="price">月20万円×12か月<br>（一括 220万円）</td><td>経営者お一人に、代表の鈴木とCIOの橋本が伴走。月2回・各30分のオンライン相談と、チャットでの随時相談。導入企業は84社（2026年12月23日現在）。受けていただく方は、面談でご相談させてください</td></tr>
+<tr class="pick"><th>社内FDE育成<br>プログラム<small>当社のおすすめ</small></th><td class="price">月60万円×6か月<br>（一括 300万円）</td><td>業務をよく知る社員3名さままでが、AIの仕組みを自分で作り、動かせるようになるまでの6か月。1人3本、計9本の仕組みづくりが目標</td></tr>
+</tbody></table></div>
+<div class="rec">
+<h3><span class="ib">当社のおすすめは、</span><span class="ib">鈴木顧問lightと</span><span class="ib">社内FDE育成プログラム</span></h3>
+<p><strong>営業支援</strong>は、まず会食に一度お試しでご参加いただき、どんな経営者が集まるかを確かめてください。続けるなら、月2回まで優先参加でき、いつでも相談できる<strong>鈴木顧問light</strong>が始めやすいと考えます。会いたい相手の条件がはっきりし、個別のご紹介まで必要になったら<strong>bondプレミアム</strong>へ。</p>
+<p><strong>生成AI活用支援</strong>は、作った仕組みと、作れる社員の方が貴社に残る<strong>社内FDE育成プログラム</strong>をおすすめします。受講の時間が取りにくければ、<strong>生成AI活用支援パック</strong>から始められます。</p>
+</div>
+<h3 class="sub"><span class="ib">何件のご成約で、</span><span class="ib">営業支援の費用と同じ粗利になるか</span></h3>
+<table class="pay" style="background:#fff">
+<thead><tr><th>年間の費用</th><th><span class="ib">1件の</span><span class="ib">粗利</span><br><span class="nw">50万円</span></th><th><span class="ib">1件の</span><span class="ib">粗利</span><br><span class="nw">100万円</span></th><th><span class="ib">1件の</span><span class="ib">粗利</span><br><span class="nw">200万円</span></th></tr></thead>
+<tbody>
+<tr><th><span class="nw">AI経営者クラブβ</span> <span class="nw">60万円</span></th><td>2件</td><td>1件</td><td>1件</td></tr>
+<tr><th><span class="nw">鈴木顧問light（一括）</span> <span class="nw">120万円</span></th><td>3件</td><td>2件</td><td>1件</td></tr>
+<tr><th><span class="nw">鈴木顧問light（月払い）</span> <span class="nw">180万円</span></th><td>4件</td><td>2件</td><td>1件</td></tr>
+<tr><th><span class="nw">営業顧問</span> <span class="nw">360万円</span></th><td>8件</td><td>4件</td><td>2件</td></tr>
+<tr><th><span class="nw">bondプレミアム</span> <span class="nw">600万円</span></th><td>12件</td><td>6件</td><td>3件</td></tr>
+</tbody></table>
+<p class="note">年間の費用を1件の粗利で割り、端数を切り上げた計算です。粗利は仮の額で、貴社の数字ではありません。営業支援は、初年度は年間契約です。bondプレミアムの新規のお受けは、毎月先着3社です。いずれのプランも、ご紹介、商談、受注、売上を保証するものではありません。</p>
+</div></section>
+
+<section id="fde"><div class="w">
+<h2><span class="ib">社内FDE育成プログラム：</span><span class="ib">AIの仕組みを作れる社員を育てる</span></h2>
+<p class="intro">FDEは、現場に入り、業務に合わせてAIの仕組みを作り、動かす人材です。営業やマーケティングの仕事をよく知る社員の方が、6か月（24週）で作れるようになることを目指します。エンジニアの経験は要りません。表計算の関数を自分で組める方が目安です。</p>
+<h3 class="sub"><span class="ib">貴社で作る仕組みの例</span><span class="tag">案</span></h3>
+<div class="first">
+<div><h3>面談前の1枚を作る仕組み</h3><p>相手の事業、資金調達、採用計画を調べ、質問の案と、近い移転事例を1枚にまとめます。</p></div>
+<div><h3>後継テナントを探す仕組み</h3><p>退去する会社と、入居を希望する会社の条件を照らし合わせ、合いそうな順に並べます。声をかける相手は、営業の方が決めます。</p></div>
+<div><h3>連絡する時期を知らせる仕組み</h3><p>Salesforceの記録から、増員や契約更新の時期を拾い、連絡文の下書きを添えてSlackに届けます。</p></div>
+</div>
+<h3 class="sub">6か月の流れ</h3>
+<ol class="steps">
+<li><span>1〜12週</span><h3>作り方を身につける</h3><p>週1回60分の合同セッションで、ご自身の業務を題材に作ります。</p></li>
+<li><span>12週目</span><h3>中間発表</h3><p>大隅様や関口社長にもご同席いただき、できた仕組みを確かめます。</p></li>
+<li><span>13〜24週</span><h3>仕事の中で動かす</h3><p>ほかの部署にも入り、2本目と3本目を動かします。セッションは隔週60分です。</p></li>
+<li><span>24週目</span><h3>修了審査</h3><p>1人3本、計9本の動く仕組みを目標に、成果を数字で報告します。</p></li>
+</ol>
+<div class="rec"><h3><span class="ib">費用は月60万円×6か月</span><span class="ib">（計360万円）、</span><span class="ib">一括なら300万円</span></h3>
+<p>1社3名さままでの費用で、税別です。合同セッション全18回、本番で使う前のレビュー（月4件まで）、全期間のチャット相談を含みます。講師はCIOの橋本が毎回担当し、代表の鈴木が月1回同席します。AIツールの利用料は別にかかります。</p></div>
+<p class="note">受講される方の時間は、前半が週5.5〜7.5時間、後半が週4〜6時間ほどが目安です。4名さま以上は個別にご相談ください。全員の修了や、作業時間の削減、売上などの成果を保証するものではありません。</p>
+</div></section>
+
+<section class="tint"><div class="w">
+<h2><span class="ib">2027年2月、10期目のスタートに</span><span class="ib">間に合わせる進め方（案）</span></h2>
+<ol class="steps">
+<li><span>12月25日</span><h3>会いたい相手を決める</h3><p>入居、退去、オーナーのうち、いま増やしたい相手を伺います。</p></li>
+<li><span>1月</span><h3>会食を体験する</h3><p>テーマの合う回に一度ご参加いただき、集まる経営者を確かめます。</p></li>
+<li><span>2月</span><h3>続ける支援を選ぶ</h3><p>10期目の始まりに合わせ、営業支援とAIのどちらから始めるかを決めます。</p></li>
+<li><span>3〜4月</span><h3>数字で振り返る</h3><p>面談の数、移転のご相談の数、準備にかかった時間を、始める前と比べます。</p></li>
+</ol>
+<h2 class="sub" style="margin-top:64px">大隅様に伺いたいこと</h2>
+<ol class="ask">
+<li>新しいご相談は、いまどこから来ることが多いですか。ご紹介、VC、ハイッテ、営業活動では、どれが多いですか。</li>
+<li>入居、退去、オーナーの三者のうち、いま一番出会いを増やしたいのはどなたですか。</li>
+<li>スタートアップのほかに、これから増やしたいお客様はいらっしゃいますか。</li>
+<li>1件のご成約で残る粗利はおよそいくらですか。ご相談からご成約まで、何か月ほどかかりますか。</li>
+<li>営業の方が、準備の中で一番時間を取られているのは何ですか。</li>
+<li>AIの仕組みづくりを任せてみたい社員の方は、いらっしゃいますか。週に数時間を充てられそうですか。</li>
+</ol>
+</div></section>
+</main>
+<footer><div class="w">
+<h2><span class="ib">まずは一度、</span><span class="ib">会食の席へお越しください。</span></h2>
+<p style="margin-top:12px">取締役クラスの方が対象です。日程とテーマは、面談でご案内します。</p>
+<a class="btn" href="https://comix.eeasy.jp/suzuki/online">次の30分オンライン面談を予約する</a>
+<p>鈴木章裕　株式会社コミクス 代表取締役<br><a href="https://www.comix.co.jp/">https://www.comix.co.jp/</a></p>
+</div></footer>
+<div class="w src"><strong>出典と注記</strong><ul>
+<li>貴社に関する記載: 株式会社IPPO公式サイトの<a href="https://ippooffice.co.jp/service/">サービス</a>、<a href="https://ippooffice.co.jp/about/">会社概要</a>、<a href="https://ippooffice.co.jp/member/osumi/">大隅様</a>と<a href="https://ippooffice.co.jp/member/sekiguchi/">関口社長</a>のインタビュー、<a href="https://ippooffice.co.jp/results/">仲介実績</a>、<a href="https://ippooffice.co.jp/recruit/">採用情報</a>、<a href="https://ippooffice.co.jp/download/">資料ダウンロード</a>、<a href="https://ippooffice.co.jp/news/">お知らせ</a>（2026年12月25日に確認）。社員数は2026年5月現在です。</li>
+<li>「課題の仮説」「最初に会いにいく相手」「業務の整理」「貴社で作る仕組みの例」は、公開情報をもとにした当社の推定と提案です。</li>
+<li>当社に関する記載: 「AI経営者クラブβ 紹介資料」（2026年12月18日）、「bondプレミアム詳細」「顧問制度資料」（2026年11月17日）、「鈴木顧問light ご提案資料」（2026年8月20日）、「生成AI活用顧問 サービス概要」（2026年12月23日）、「株式会社コミクス AI支援メニュー一覧」、「社内FDE育成プログラム ご提案」（2026年12月）。会食の1回あたりの人数は2026年5月末時点の実績です。会食の日程とテーマは変更になる場合があります。</li>
+<li>当社の実測は自社での記録です。同じ結果を保証するものではありません。</li>
+</ul></div>
+<script>
+(function(){var g=function(i){return document.getElementById(i)},n=g("n"),m=g("m");
+function u(){g("no").textContent=n.value+"人";g("mo").textContent=m.value+"分";g("h").textContent=Math.round(n.value*m.value/60*240).toLocaleString("ja-JP");}
+n.addEventListener("input",u);m.addEventListener("input",u);u();})();
+</script>
+</body></html>
